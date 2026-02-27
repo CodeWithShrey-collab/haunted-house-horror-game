@@ -19,7 +19,7 @@ python main.py
 
  Clone the repository:
    ```bash
-   git clone https://github.com/CodeWithShrey-collab/canine-guard.git
+   git clone https://github.com/CodeWithShrey-collab/haunted-house-horror-game.git
   ```
 
 ## ⚠ Requirements
