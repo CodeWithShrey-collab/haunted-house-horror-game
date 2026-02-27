@@ -17,6 +17,11 @@ A terminal-based horror survival game built with Python.
 
 python main.py
 
+ Clone the repository:
+   ```bash
+   git clone https://github.com/CodeWithShrey-collab/canine-guard.git
+  ```
+
 ## ⚠ Requirements
 
 - Windows OS (uses winsound module)
